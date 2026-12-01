@@ -287,3 +287,222 @@ csv_text = """პროდუქტი,ფასი,რაოდენობა
 ║  გადასახ.: 8,400.00 ₾      ║
 ╚══════════════════════════════╝
 ```
+
+---
+
+<details>
+<summary>პასუხები</summary>
+
+### ამოცანა 1
+
+```python
+word = "Analytics"
+
+print(word[0])
+print(word[-1])
+print(word[2])
+print(len(word))
+```
+
+### ამოცანა 2
+
+```python
+text = "Data Analytics Course"
+
+print(text[0:4])
+print(text[5:14])
+print(text[15:21])
+print(text[::-1])
+```
+
+### ამოცანა 3
+
+```python
+city = "Tbilisi"
+
+print(city.upper())
+print(city.lower())
+print(len(city))
+print("bil" in city)
+```
+
+### ამოცანა 4
+
+```python
+name = "ნინო"
+age = 22
+city = "ბათუმი"
+
+print(f"სახელი: {name}, ასაკი: {age}, ქალაქი: {city}")
+```
+
+### ამოცანა 5
+
+```python
+email = "user@example.com"
+
+print("@" in email)
+print(" " in email)
+print("example" in email)
+print(email.startswith("user"))
+```
+
+### ამოცანა 6
+
+```python
+messy = "   taMta   GeLAShViLi   "
+
+clean = " ".join(messy.strip().lower().split()).title()
+print(clean)
+```
+
+### ამოცანა 7
+
+```python
+csv_data = "თბილისი;ბათუმი;ქუთაისი;რუსთავი;ზუგდიდი"
+
+cities = csv_data.split(";")
+print(len(cities))
+print(", ".join(cities))
+print("\n".join(cities))
+```
+
+### ამოცანა 8
+
+```python
+text = "I love Java and Java is great"
+
+new_text = text.replace("Java", "Python")
+print(new_text)
+print(new_text.count("Python"))
+```
+
+### ამოცანა 9
+
+```python
+product = "ლეპტოპი"
+price = 2499.90
+quantity = 3
+
+print(f"პროდუქტი: {product}")
+print(f"ფასი: {price:,.2f} ₾")
+print(f"რაოდენობა: {quantity}")
+print(f"ჯამი: {price * quantity:,.2f} ₾")
+```
+
+### ამოცანა 10
+
+```python
+word = "Python"
+
+reversed_word = word[::-1]
+print(reversed_word)
+print(word == reversed_word)
+
+word2 = "madam"
+print(word2 == word2[::-1])
+```
+
+### ამოცანა 11
+
+```python
+text = "Python is great for data analytics and data science"
+
+words = text.split()
+print("სიტყვები:", len(words))
+print("სიმბოლოები:", len(text.replace(" ", "")))
+print("პირველი:", words[0])
+print("ბოლო:", words[-1])
+print(f'"data": {text.count("data")}-ჯერ')
+```
+
+### ამოცანა 12
+
+```python
+raw_data = "  Name: ანა გელაშვილი, Age: 25, City: თბილისი  "
+
+parts = raw_data.strip().split(",")
+name = parts[0].split(":")[1].strip()
+age = int(parts[1].split(":")[1].strip())
+city = parts[2].split(":")[1].strip()
+
+print(name)
+print(age)
+print(city)
+```
+
+### ამოცანა 13
+
+```python
+name = input("სახელი: ")
+rate = float(input("საათობრივი ტარიფი: "))
+hours = float(input("ნამუშევარი საათები: "))
+
+gross = rate * hours
+tax = gross * 0.20
+net = gross - tax
+
+print("══════════════════════════════")
+print(f"  თანამშრომელი: {name}")
+print(f"  ბრუტო:     {gross:>12,.2f} ₾")
+print(f"  გადასახადი:   {tax:>12,.2f} ₾")
+print(f"  წმინდა:    {net:>12,.2f} ₾")
+print("══════════════════════════════")
+```
+
+### ამოცანა 14
+
+```python
+csv_text = """პროდუქტი,ფასი,რაოდენობა
+ყურსასმენი,85.50,3
+კლავიატურა,120.00,1
+მაუსი,45.99,2"""
+
+lines = csv_text.split("\n")
+total = 0
+
+line = lines[1]
+parts = line.split(",")
+subtotal = float(parts[1]) * int(parts[2])
+total += subtotal
+print(f"{parts[0]}: {subtotal:.2f} ₾")
+
+line = lines[2]
+parts = line.split(",")
+subtotal = float(parts[1]) * int(parts[2])
+total += subtotal
+print(f"{parts[0]}: {subtotal:.2f} ₾")
+
+line = lines[3]
+parts = line.split(",")
+subtotal = float(parts[1]) * int(parts[2])
+total += subtotal
+print(f"{parts[0]}: {subtotal:.2f} ₾")
+
+print("---")
+print(f"საერთო ჯამი: {total:.2f} ₾")
+```
+
+### ამოცანა 15
+
+```python
+first = input("სახელი: ")
+last = input("გვარი: ")
+city = input("ქალაქი: ")
+salary = float(input("ხელფასი: "))
+
+email_prefix = f"{first.lower()}.{last.lower()}"
+annual = salary * 12
+tax = annual * 0.20
+
+print("╔══════════════════════════════╗")
+print(f"║  სახელი:   {first} {last}")
+print(f"║  ქალაქი:   {city}")
+print(f"║  ელ-ფოსტა: {email_prefix}")
+print(f"║  ხელფასი:  {salary:,.2f} ₾/თვე")
+print(f"║  წლიური:   {annual:,.2f} ₾")
+print(f"║  გადასახ.: {tax:,.2f} ₾")
+print("╚══════════════════════════════╝")
+```
+
+</details>

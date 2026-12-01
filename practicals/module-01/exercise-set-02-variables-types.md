@@ -266,3 +266,195 @@ expected = 0.3
 ```
 
 > **მინიშნება:** გამოიყენეთ `round()` ან `abs(result - expected) < 0.0001`.
+
+---
+
+<details>
+<summary>პასუხები</summary>
+
+### ამოცანა 1
+
+```python
+name = "თამთა"
+age = 22
+height = 1.68
+
+print(name)
+print(age)
+print(height)
+```
+
+### ამოცანა 2
+
+```python
+a = 42
+b = 3.14
+c = "hello"
+d = True
+e = None
+
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))
+print(d, type(d))
+print(e, type(e))
+```
+
+### ამოცანა 3
+
+```python
+x = 10
+y = 20
+
+temp = x
+x = y
+y = temp
+print("x =", x, "y =", y)
+
+# ან Python-ის ხერხით:
+# x, y = y, x
+```
+
+### ამოცანა 4
+
+```python
+first_name = "ანა"
+last_name = "გელაშვილი"
+birth_year = 2004
+city = "თბილისი"
+
+print(first_name, last_name + ",", birth_year, city)
+```
+
+### ამოცანა 5
+
+```python
+a = 10
+b = 3
+
+result1 = a / b
+result2 = a // b
+result3 = a / 5
+
+print("a / b =", result1, type(result1))
+print("a // b =", result2, type(result2))
+print("a / 5 =", result3, type(result3))
+```
+
+### ამოცანა 6
+
+```python
+mystery = 100
+print(mystery, type(mystery))
+
+mystery = "hundred"
+print(mystery, type(mystery))
+
+mystery = True
+print(mystery, type(mystery))
+
+# დასკვნა: Python-ში ცვლადს ნებისმიერ დროს შეიძლება სხვა ტიპის მნიშვნელობა მიენიჭოს
+```
+
+### ამოცანა 7
+
+```python
+width, height, depth = 5, 3, 2
+
+area = width * height
+volume = width * height * depth
+perimeter = 2 * (width + height)
+
+print("ფართობი:", area)
+print("მოცულობა:", volume)
+print("პერიმეტრი:", perimeter)
+```
+
+### ამოცანა 8
+
+```python
+my_int = 42
+my_float = 3.14
+my_str = "გამარჯობა"
+my_bool = True
+my_none = None
+
+print("მნიშვნელობა     ტიპი")
+print("-----------     ----")
+print(my_int, "            ", type(my_int).__name__)
+print(my_float, "          ", type(my_float).__name__)
+print(my_str, "     ", type(my_str).__name__)
+print(my_bool, "           ", type(my_bool).__name__)
+print(my_none, "           ", type(my_none).__name__)
+```
+
+### ამოცანა 9
+
+```python
+total_minutes = 527
+
+hours = total_minutes // 60
+minutes = total_minutes % 60
+
+print(total_minutes, "წუთი =", hours, "საათი და", minutes, "წუთი")
+```
+
+### ამოცანა 10
+
+```python
+celsius = 36.6
+
+fahrenheit = celsius * 9 / 5 + 32
+kelvin = celsius + 273.15
+
+print("ცელსიუსი:   ", round(celsius, 2))
+print("ფარენჰაიტი: ", round(fahrenheit, 2))
+print("კელვინი:    ", round(kelvin, 2))
+```
+
+### ამოცანა 11
+
+```python
+student_name = "ლუკა"
+age = 22
+gpa = 3.45
+credits_completed = 120
+credits_required = 240
+is_enrolled = True
+scholarship = None
+
+progress = credits_completed / credits_required * 100
+has_scholarship = scholarship != None
+is_honors = gpa > 3.5
+
+print("=== სტუდენტის ანგარიში ===")
+print("სახელი:", student_name)
+print("ასაკი:", age)
+print("GPA:", gpa)
+print("პროგრესი:", str(progress) + "%")
+print("ჩარიცხული:", is_enrolled)
+print("სტიპენდია:", has_scholarship)
+print("წარჩინებული:", is_honors)
+```
+
+### ამოცანა 12
+
+```python
+print(0.1 + 0.2)        # 0.30000000000000004
+print(0.1 + 0.2 == 0.3) # False
+
+# კომპიუტერი ათწილად რიცხვებს ორობით სისტემაში ინახავს.
+# 0.1 და 0.2 ზუსტად ვერ გამოისახება ორობითში,
+# ამიტომ ჯამი ზუსტად 0.3 არ არის, არამედ 0.30000000000000004.
+
+result = 0.1 + 0.2
+expected = 0.3
+
+# გზა 1: round()
+print(round(result, 10) == round(expected, 10))  # True
+
+# გზა 2: abs() სხვაობა
+print(abs(result - expected) < 0.0001)  # True
+```
+
+</details>

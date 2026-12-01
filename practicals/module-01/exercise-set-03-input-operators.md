@@ -258,3 +258,153 @@ y2: 4
 ```
 
 > **მინიშნება:** `round(daily, 2)` დღიური შემოსავლის დამრგვალებისთვის.
+
+---
+
+<details>
+<summary>პასუხები</summary>
+
+### ამოცანა 1
+
+```python
+name = input("შეიყვანეთ სახელი: ")
+print("გამარჯობა,", name + "!")
+```
+
+### ამოცანა 2
+
+```python
+name = input("შეიყვანეთ სახელი: ")
+age = int(input("შეიყვანეთ ასაკი: "))
+print(name, "არის", age, "წლის")
+```
+
+### ამოცანა 3
+
+```python
+a = 23
+b = 7
+print(a, "+", b, "=", a + b)
+print(a, "-", b, "=", a - b)
+print(a, "*", b, "=", a * b)
+print(a, "/", b, "=", a / b)
+print(a, "//", b, "=", a // b)
+print(a, "%", b, "=", a % b)
+print(a, "**", b, "=", a ** b)
+```
+
+### ამოცანა 4
+
+```python
+x = 15
+y = 20
+print(x, "==", y, "→", x == y)
+print(x, "!=", y, "→", x != y)
+print(x, ">", y, "→", x > y)
+print(x, "<", y, "→", x < y)
+print(x, ">=", y, "→", x >= y)
+print(x, "<=", y, "→", x <= y)
+```
+
+### ამოცანა 5
+
+```python
+a = float(input("პირველი რიცხვი: "))
+b = float(input("მეორე რიცხვი: "))
+print(a, "+", b, "=", a + b)
+print(a, "-", b, "=", a - b)
+print(a, "*", b, "=", a * b)
+print(a, "/", b, "=", a / b)
+```
+
+### ამოცანა 6
+
+```python
+print(2 + 3 * 4)        # 3*4=12, 2+12=14
+print((2 + 3) * 4)      # 2+3=5, 5*4=20
+print(10 - 2 ** 3)       # 2**3=8, 10-8=2
+print(15 // 4 + 15 % 4)  # 15//4=3, 15%4=3, 3+3=6
+print(2 ** 2 ** 3)        # 2**3=8 (მარჯვნიდან), 2**8=256
+print(100 // 3 // 3)      # 100//3=33, 33//3=11
+```
+
+### ამოცანა 7
+
+```python
+number = int(input("შეიყვანეთ რიცხვი: "))
+print(number, "% 2 =", number % 2)
+print("ნაშთი 0 ნიშნავს ლუწს, 1 ნიშნავს კენტს")
+print(number, "ლუწია:", number % 2 == 0)
+```
+
+### ამოცანა 8
+
+```python
+total_seconds = 3661
+hours = total_seconds // 3600
+remaining = total_seconds % 3600
+minutes = remaining // 60
+seconds = remaining % 60
+print(total_seconds, "წამი =", hours, "საათი,", minutes, "წუთი და", seconds, "წამი")
+```
+
+### ამოცანა 9
+
+```python
+rate = float(input("საათობრივი ტარიფი: "))
+hours = float(input("ნამუშევარი საათები: "))
+gross = rate * hours
+tax = gross * 0.20
+net = gross - tax
+print("=" * 30)
+print("ბრუტო ხელფასი: ", gross, "₾")
+print("გადასახადი (20%):", tax, "₾")
+print("წმინდა ხელფასი: ", net, "₾")
+print("=" * 30)
+```
+
+### ამოცანა 10
+
+```python
+usd_to_gel = 2.72
+eur_to_gel = 2.95
+gbp_to_gel = 3.45
+amount = float(input("შეიყვანეთ თანხა: "))
+print(amount, "USD =", amount * usd_to_gel, "GEL")
+print(amount, "EUR =", amount * eur_to_gel, "GEL")
+print(amount, "GBP =", amount * gbp_to_gel, "GEL")
+```
+
+### ამოცანა 11
+
+```python
+x1 = float(input("x1: "))
+y1 = float(input("y1: "))
+x2 = float(input("x2: "))
+y2 = float(input("y2: "))
+distance = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5
+print("მანძილი:", distance)
+```
+
+### ამოცანა 12
+
+```python
+name = input("შეიყვანეთ სახელი: ")
+birth_year = int(input("შეიყვანეთ დაბადების წელი: "))
+salary = float(input("შეიყვანეთ თვიური ხელფასი: "))
+
+age = 2026 - birth_year
+age_days = age * 365
+annual = salary * 12
+daily = round(annual / 365, 2)
+
+print()
+print("=== პროფილის ანგარიში ===")
+print("სახელი:", name)
+print("ასაკი:", age, "წელი")
+print("ასაკი დღეებში:", age_days)
+print("წლიური ხელფასი:", annual, "₾")
+print("დღიური შემოსავალი:", daily, "₾")
+```
+
+</details>
