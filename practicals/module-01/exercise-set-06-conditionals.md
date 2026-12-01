@@ -199,3 +199,245 @@ correct_password = "python2026"
 შეფასება: კარგი (B)
 სტატუსი: ჩაბარებულია
 ```
+
+---
+
+<details>
+<summary>პასუხები</summary>
+
+### ამოცანა 1
+
+```python
+number = 17
+
+if number % 2 == 0:
+    print(f"{number} ლუწია")
+else:
+    print(f"{number} კენტია")
+```
+
+### ამოცანა 2
+
+```python
+score = 73
+
+if score >= 90:
+    print("A (ფრიადი)")
+elif score >= 80:
+    print("B (კარგი)")
+elif score >= 70:
+    print("C (საშუალო)")
+elif score >= 60:
+    print("D (დამაკმაყოფილებელი)")
+else:
+    print("F (ჩაიჭრა)")
+```
+
+### ამოცანა 3
+
+```python
+# number = int(input("შეიყვანეთ რიცხვი: "))
+number = -7
+
+if number > 0:
+    print("დადებითი")
+elif number < 0:
+    print("უარყოფითი")
+else:
+    print("ნული")
+```
+
+### ამოცანა 4
+
+```python
+# age = int(input("შეიყვანეთ ასაკი: "))
+age = 25
+
+if age < 0 or age > 150:
+    print("არასწორი ასაკი")
+elif age <= 12:
+    print("ბავშვი")
+elif age <= 17:
+    print("მოზარდი")
+elif age <= 64:
+    print("ზრდასრული")
+else:
+    print("პენსიონერი")
+```
+
+### ამოცანა 5
+
+```python
+# month = int(input("თვის ნომერი (1-12): "))
+month = 3
+
+if month < 1 or month > 12:
+    print("არასწორი თვე")
+elif month in (12, 1, 2):
+    print("ზამთარი")
+elif month in (3, 4, 5):
+    print("გაზაფხული")
+elif month in (6, 7, 8):
+    print("ზაფხული")
+else:
+    print("შემოდგომა")
+```
+
+### ამოცანა 6
+
+```python
+# weight = float(input("წონა (კგ): "))
+# height_cm = float(input("სიმაღლე (სმ): "))
+weight = 65
+height_cm = 170
+
+height_m = height_cm / 100
+bmi = weight / (height_m ** 2)
+
+print(f"BMI: {bmi:.2f}")
+
+if bmi < 18.5:
+    print("კატეგორია: წონის დეფიციტი")
+elif bmi < 25:
+    print("კატეგორია: ნორმალური")
+elif bmi < 30:
+    print("კატეგორია: ჭარბი წონა")
+else:
+    print("კატეგორია: სიმსუქნე")
+```
+
+### ამოცანა 7
+
+```python
+# a = float(input("გვერდი 1: "))
+# b = float(input("გვერდი 2: "))
+# c = float(input("გვერდი 3: "))
+a, b, c = 3, 4, 5
+
+if a <= 0 or b <= 0 or c <= 0:
+    print("გვერდები დადებითი უნდა იყოს")
+elif a + b <= c or a + c <= b or b + c <= a:
+    print("სამკუთხედი ვერ შედგება")
+elif a == b == c:
+    print("ტოლგვერდა")
+elif a == b or b == c or a == c:
+    print("ტოლფერდა")
+else:
+    print("სხვადასხვაგვერდიანი")
+```
+
+### ამოცანა 8
+
+```python
+# age = int(input("ასაკი: "))
+# day = int(input("კვირის დღე (1-7): "))
+age = 30
+day = 1
+
+if age < 12:
+    price = 5
+elif age <= 25:
+    price = 10
+elif age <= 64:
+    price = 15
+else:
+    price = 7
+
+if day in (1, 2):
+    price = price * 0.5
+    print(f"ბილეთი: {price:.2f} ₾ (ფასდაკლება!)")
+else:
+    print(f"ბილეთი: {price:.2f} ₾")
+```
+
+### ამოცანა 9
+
+```python
+# year = int(input("შეიყვანეთ წელი: "))
+year = 2024
+
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print(f"{year} ნახტომი წელია")
+else:
+    print(f"{year} ნახტომი წელი არ არის")
+```
+
+### ამოცანა 10
+
+```python
+# income = float(input("წლიური შემოსავალი: "))
+income = 70000
+
+bracket_1 = min(income, 20000)
+bracket_2 = max(0, min(income, 50000) - 20000)
+bracket_3 = max(0, min(income, 100000) - 50000)
+bracket_4 = max(0, income - 100000)
+
+tax_1 = bracket_1 * 0.0
+tax_2 = bracket_2 * 0.15
+tax_3 = bracket_3 * 0.25
+tax_4 = bracket_4 * 0.35
+tax = tax_1 + tax_2 + tax_3 + tax_4
+
+print(f"=== გადასახადის კალკულატორი ===")
+print(f"შემოსავალი: {income:,.0f} ₾")
+print(f"0-20,000: {tax_1:,.2f} ₾")
+print(f"20,001-50,000: {tax_2:,.2f} ₾")
+print(f"50,001-{min(income, 100000):,.0f}: {tax_3:,.2f} ₾")
+if bracket_4 > 0:
+    print(f"100,001-{income:,.0f}: {tax_4:,.2f} ₾")
+print(f"ჯამი გადასახადი: {tax:,.2f} ₾")
+print(f"ეფექტური განაკვეთი: {tax / income * 100:.2f}%")
+```
+
+### ამოცანა 11
+
+```python
+correct_username = "admin"
+correct_password = "python2026"
+
+# username = input("მომხმარებლის სახელი: ")
+# password = input("პაროლი: ")
+username = "Admin"
+password = "python2026"
+
+if username.lower() == correct_username:
+    if password == correct_password:
+        print("წარმატებით შეხვედით!")
+    else:
+        print("არასწორი პაროლი")
+else:
+    print("მომხმარებელი ვერ მოიძებნა")
+```
+
+### ამოცანა 12
+
+```python
+# score = int(input("ქულა: "))
+score = 85
+
+if score < 0 or score > 100:
+    print("არასწორი ქულა")
+else:
+    if score >= 91:
+        grade = "ფრიადი (A)"
+    elif score >= 81:
+        grade = "კარგი (B)"
+    elif score >= 71:
+        grade = "დამაკმაყოფილებელი (C)"
+    elif score >= 61:
+        grade = "საკმარისი (D)"
+    elif score >= 51:
+        grade = "სუსტი (E)"
+    else:
+        grade = "ჩაიჭრა (F)"
+
+    print(f"შეფასება: {grade}")
+
+    if score >= 51:
+        print("სტატუსი: ჩაბარებულია")
+    else:
+        print("სტატუსი: ვერ ჩააბარა")
+```
+
+</details>

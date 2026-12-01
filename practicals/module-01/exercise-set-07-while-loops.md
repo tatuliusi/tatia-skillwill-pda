@@ -260,3 +260,211 @@ balance = 1000.0
 არჩევანი: 4
 მადლობა!
 ```
+
+---
+
+<details>
+<summary>პასუხები</summary>
+
+### ამოცანა 1
+
+```python
+i = 10
+while i >= 1:
+    print(i)
+    i -= 1
+print("დაწყება!")
+```
+
+### ამოცანა 2
+
+```python
+n = 50
+total = 0
+i = 1
+while i <= n:
+    total += i
+    i += 1
+print(f"ჯამი: {total}")
+```
+
+### ამოცანა 3
+
+```python
+number = 7
+i = 1
+while i <= 10:
+    print(f"{number} x {i} = {number * i}")
+    i += 1
+```
+
+### ამოცანა 4
+
+```python
+number = 123456
+original = number
+count = 0
+while number > 0:
+    number //= 10
+    count += 1
+print(f"{original} - {count} ციფრი")
+```
+
+### ამოცანა 5
+
+```python
+number = 91
+divisor = 2
+found = False
+while divisor < number:
+    if number % divisor == 0:
+        print(f"{number}-ის პირველი გამყოფი: {divisor}")
+        found = True
+        break
+    divisor += 1
+if not found:
+    print(f"{number} მარტივი რიცხვია")
+```
+
+### ამოცანა 6
+
+```python
+numbers = "12 -5 8 -3 0 15 -1 7"
+parts = numbers.split()
+i = 0
+while i < len(parts):
+    num = int(parts[i])
+    i += 1
+    if num <= 0:
+        continue
+    print(num)
+```
+
+### ამოცანა 7
+
+```python
+while True:
+    age = int(input("ასაკი (1-120): "))
+    if 1 <= age <= 120:
+        print(f"მადლობა! თქვენი ასაკი: {age}")
+        break
+    print("შეცდომა! სცადეთ თავიდან.")
+```
+
+### ამოცანა 8
+
+```python
+correct_password = "python123"
+max_attempts = 3
+attempt = 1
+while attempt <= max_attempts:
+    password = input(f"პაროლი (მცდელობა {attempt}/{max_attempts}): ")
+    if password == correct_password:
+        print("წარმატება!")
+        break
+    print("არასწორი!")
+    attempt += 1
+else:
+    print("ანგარიში დაბლოკილია!")
+```
+
+### ამოცანა 9
+
+```python
+number = 9876
+original = number
+digit_sum = 0
+while number > 0:
+    digit_sum += number % 10
+    number //= 10
+print(f"{original} ციფრების ჯამი: {digit_sum}")
+```
+
+### ამოცანა 10
+
+```python
+secret = 42
+attempts = 0
+while True:
+    guess = int(input("რიცხვი (1-100): "))
+    attempts += 1
+    if guess < secret:
+        print("მეტია!")
+    elif guess > secret:
+        print("ნაკლებია!")
+    else:
+        print(f"გამოიცანით! მცდელობები: {attempts}")
+        break
+```
+
+### ამოცანა 11
+
+```python
+while True:
+    a = float(input("პირველი რიცხვი: "))
+    b = float(input("მეორე რიცხვი: "))
+    op = input("ოპერაცია (+, -, *, /): ")
+
+    if op == "+":
+        print(f"{a} + {b} = {round(a + b, 2)}")
+    elif op == "-":
+        print(f"{a} - {b} = {round(a - b, 2)}")
+    elif op == "*":
+        print(f"{a} * {b} = {round(a * b, 2)}")
+    elif op == "/":
+        if b == 0:
+            print("შეცდომა: 0-ზე გაყოფა არ შეიძლება!")
+        else:
+            print(f"{a} / {b} = {round(a / b, 2)}")
+    else:
+        print("უცნობი ოპერაცია")
+
+    again = input("\nგაგრძელება? (yes/no): ")
+    if again.lower() == "no":
+        print("ნახვამდის!")
+        break
+    print()
+```
+
+### ამოცანა 12
+
+```python
+balance = 1000.0
+
+while True:
+    print("\n=== ATM ===")
+    print("1. ბალანსის ნახვა")
+    print("2. თანხის ჩარიცხვა")
+    print("3. თანხის გამოტანა")
+    print("4. გასვლა")
+
+    choice = input("არჩევანი: ")
+
+    if choice == "1":
+        print(f"ბალანსი: {balance:,.2f} ₾")
+    elif choice == "2":
+        amount = float(input("თანხა: "))
+        if amount > 0:
+            balance += amount
+            print(f"ჩარიცხულია: {amount:.2f} ₾")
+            print(f"ბალანსი: {balance:,.2f} ₾")
+        else:
+            print("შეცდომა: თანხა დადებითი უნდა იყოს!")
+    elif choice == "3":
+        amount = float(input("თანხა: "))
+        if amount > balance:
+            print("შეცდომა: არასაკმარისი თანხა!")
+        elif amount <= 0:
+            print("შეცდომა: თანხა დადებითი უნდა იყოს!")
+        else:
+            balance -= amount
+            print(f"გამოტანილია: {amount:.2f} ₾")
+            print(f"ბალანსი: {balance:,.2f} ₾")
+    elif choice == "4":
+        print("მადლობა!")
+        break
+    else:
+        print("არასწორი არჩევანი")
+```
+
+</details>
