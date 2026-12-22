@@ -93,8 +93,8 @@
    პაროლი:    'hello'
    შემოწმება: ✗ არავალიდური
    სიძლიერე:  WEAK
-   ქულა:      1/6
-   დარღვეული წესები: length, uppercase, digit, special, common
+   ქულა:      2/6
+   დარღვეული წესები: length, uppercase, digit, special
    ```
 
 ### სავალდებულო ტესტები
