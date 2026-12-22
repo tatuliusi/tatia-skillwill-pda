@@ -1,3 +1,6 @@
+# Lecturer-only materials (answer keys, grading notes)
+solutions/
+
 # Virtual environments
 .venv/
 venv/
