@@ -13,6 +13,8 @@ This repository serves as a structured knowledge base for delivering a Python fo
 ├── lectures/              # Slide decks and lecture notes (per session)
 ├── practicals/            # In-class exercises, datasets, and solutions (per session)
 ├── behavioral-plans/      # Pacing, engagement, and classroom management plans (per session)
+├── solutions/             # Reference solutions for practicals and exams (per module)
+├── knowledge-base/        # Source material from Skillwill (program docs, presentations)
 └── resources/             # Shared references, cheat sheets, templates, and reading lists
 ```
 
