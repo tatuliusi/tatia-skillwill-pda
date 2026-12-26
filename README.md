@@ -18,14 +18,15 @@ This repository serves as a structured knowledge base for delivering a Python fo
 └── resources/             # Shared references, cheat sheets, templates, and reading lists
 ```
 
-### Session Naming Convention
+### Naming Convention
 
-All session-based directories follow a consistent naming pattern:
+Materials are grouped by module, and files within a module are named by week and weekday:
 
 ```
-session-01-intro-to-python/
-session-02-data-structures/
-session-03-pandas-basics/
+module-01/
+├── week-01-tue-intro-setup-print.md
+├── week-01-wed-variables-types.md
+├── week-01-thu-input-operators.md
 ...
 ```
 
