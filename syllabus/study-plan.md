@@ -237,20 +237,20 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Series + DataFrames**
 - Lecture (~1h): What is pandas, why it's the backbone of data analytics. Series (creation, indexing, vectorized ops). DataFrame (creation from dicts, attributes: `shape`, `dtypes`, `columns`, `index`, `values`)
-- Practice (~2h): **Exercise Set 17** — 15 problems on Series and DataFrames
+- Practice (~2h): **Exercise Set 18** — 15 problems on Series and DataFrames
 
 **Tuesday 3h — Loading Data + Exploration**
 - Lecture (~1h): `pd.read_csv()` (key params: `sep`, `header`, `names`, `index_col`, `usecols`, `dtype`, `nrows`), `pd.read_excel()`, `to_csv()` with `index=False`. Exploration: `head()`, `tail()`, `sample()`, `info()`, `describe()`, `value_counts()`, `nunique()`
-- Practice (~2h): **Exercise Set 18** — 15 problems on loading and exploring
+- Practice (~2h): **Exercise Set 19** — 15 problems on loading and exploring
   - Dataset: Kaggle Superstore Sales (the class's reference dataset for Weeks 6–9)
 
 **Wednesday 2h — Indexing & Selection**
 - Lecture (~1h): Column selection (single, multiple), `loc[]` (label-based), `iloc[]` (position-based), setting values
-- Practice (~1h): **Exercise Set 19** — 12 problems on indexing and selection
+- Practice (~1h): **Exercise Set 20** — 12 problems on indexing and selection
 
 **Thursday 2h — Column Operations + Sorting**
 - Lecture (~1h): `sort_values()` (single/multi-column), `nlargest()`/`nsmallest()`. Adding columns (direct assignment, computed), renaming (`rename(columns={})`), dropping (`drop(columns=[])`)
-- Practice (~1h): **Exercise Set 20** — 12 problems on sorting and column operations
+- Practice (~1h): **Exercise Set 21** — 12 problems on sorting and column operations
 
 > **Homework Week 6:** "Dataset Explorer" — load the Superstore dataset, produce a data profile report (shape, types, nulls, distributions, observations) in a Jupyter Notebook. Due Jan 25.
 
@@ -260,18 +260,18 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Boolean Indexing & Filtering**
 - Lecture (~1h): Boolean indexing (single/combined conditions), `&`, `|`, `~` with parentheses, `isin()`, `between()`, `.str.contains()`, `query()`
-- Practice (~2h): **Exercise Set 21** — 15 problems on filtering (using Superstore data)
+- Practice (~2h): **Exercise Set 22** — 15 problems on filtering (using Superstore data)
 
 **Tuesday 3h — apply() + String Operations**
 - Lecture (~1h): `apply()` on columns and rows, `map()`, `replace()`, lambda with apply. `.str` accessor: `lower()`, `upper()`, `strip()`, `replace()`, `split()`, `contains()`
-- Practice (~2h): **Exercise Set 22** — 15 problems on apply and string operations
+- Practice (~2h): **Exercise Set 23** — 15 problems on apply and string operations
 
 **Wednesday 2h — Data Types + Dates**
 - Lecture (~1h): `astype()`, `pd.to_numeric(errors='coerce')`, `pd.to_datetime()`, `.dt` accessor (`year`, `month`, `day`, `dayofweek`), date arithmetic
-- Practice (~1h): **Exercise Set 23** — 12 problems on type conversion and dates
+- Practice (~1h): **Exercise Set 24** — 12 problems on type conversion and dates
 
 **Thursday 2h — Combining Skills Practice**
-- Practice (~2h): **Exercise Set 24** — 12 problems combining filtering + sorting + columns + string ops on real data
+- Practice (~2h): **Exercise Set 25** — 12 problems combining filtering + sorting + columns + string ops on real data
 
 > **Homework Week 7:** "Sports Data Analysis" — using real sports data: filter by team/position, compute per-game stats, create computed columns, clean player names. Due Feb 1.
 
@@ -281,18 +281,18 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Missing Data**
 - Lecture (~1h): What is NaN/None, how they propagate. Detection: `isna()`, `notna()`, `isna().sum()`, `isna().mean()`. Dropping: `dropna()` (`how`, `thresh`, `subset`). Filling: `fillna()` (constant, ffill/bfill, mean/median). Strategy: when to drop vs fill
-- Practice (~2h): **Exercise Set 25** — 15 problems on missing data
+- Practice (~2h): **Exercise Set 26** — 15 problems on missing data
 
 **Tuesday 3h — GroupBy I — Split-Apply-Combine**
 - Lecture (~1h): Concept: split → apply → combine. `groupby()` (single/multiple columns). Aggregation: `sum()`, `mean()`, `count()`, `min()`, `max()`, `std()`. `size()` vs `count()`
-- Practice (~2h): **Exercise Set 26** — 15 problems on groupby basics
+- Practice (~2h): **Exercise Set 27** — 15 problems on groupby basics
 
 **Wednesday 2h — GroupBy II — Advanced Aggregation**
 - Lecture (~1h): `.agg()` with multiple/named functions, `transform()` (same-size output — group percentages), `filter()` (keep groups by condition)
-- Practice (~1h): **Exercise Set 27** — 12 problems on advanced groupby
+- Practice (~1h): **Exercise Set 28** — 12 problems on advanced groupby
 
 **Thursday 2h — Practice: Missing Data + GroupBy**
-- Practice (~2h): **Exercise Set 28** — 12 problems combining missing data handling + groupby on real data
+- Practice (~2h): **Exercise Set 29** — 12 problems combining missing data handling + groupby on real data
 
 > **Homework Week 8:** "Data Cleaning Challenge" — given a messy dataset, clean it step by step, document every decision in markdown, export clean version. Due Feb 8.
 
@@ -302,18 +302,18 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Merge & Join**
 - Lecture (~1h): `pd.merge()` — `how` (inner, left, right, outer), `on`/`left_on`/`right_on`, `suffixes`, `indicator=True`
-- Practice (~2h): **Exercise Set 29** — 15 problems on merging (ecommerce: orders + customers + products)
+- Practice (~2h): **Exercise Set 30** — 15 problems on merging (ecommerce: orders + customers + products)
 
 **Tuesday 3h — Concat + Pivot Tables**
 - Lecture (~1h): `pd.concat()` (vertical/horizontal, `ignore_index`). `pivot_table()` (`values`, `index`, `columns`, `aggfunc`, `margins`). `melt()` (wide→long)
-- Practice (~2h): **Exercise Set 30** — 15 problems on concat and pivot
+- Practice (~2h): **Exercise Set 31** — 15 problems on concat and pivot
 
 **Wednesday 2h — Method Chaining + Quick Plotting**
 - Lecture (~1h): Method chaining (`df.query().groupby().agg().sort_values()`). `df.plot()` for quick EDA (line, bar, hist, scatter, box)
-- Practice (~1h): **Exercise Set 31** — 12 problems on chaining and quick plots
+- Practice (~1h): **Exercise Set 32** — 12 problems on chaining and quick plots
 
 **Thursday 2h — End-to-End Practice**
-- Practice (~2h): **Exercise Set 32** — 8 mini-analyses combining all pandas skills
+- Practice (~2h): **Exercise Set 33** — 8 mini-analyses combining all pandas skills
 
 > **Homework Week 9:** "Multi-Source Integration" — merge 3 related datasets, handle mismatched keys, pivot summary, include pandas plots. Due Feb 15.
 
@@ -322,14 +322,14 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 ### Week 10 — pandas Practice + Review (Feb 15–18)
 
 **Monday 3h — Practice Session I**
-- Practice (~3h): **Exercise Set 33** — complete analysis on a new real-world dataset (load → clean → explore → analyze → visualize)
+- Practice (~3h): **Exercise Set 34** — complete analysis on a new real-world dataset (load → clean → explore → analyze → visualize)
 
 **Tuesday 3h — Practice Session II**
-- Practice (~3h): **Exercise Set 34** — another complete analysis, focus on method chaining and interpretation
+- Practice (~3h): **Exercise Set 35** — another complete analysis, focus on method chaining and interpretation
 
 **Wednesday 2h — Module 2 Review**
 - Review (~1h): Rapid-fire review of all pandas topics
-- Practice (~1h): **Mixed Exercise Set 35** — 12 problems spanning all pandas skills
+- Practice (~1h): **Mixed Exercise Set 36** — 12 problems spanning all pandas skills
 
 **Thursday 2h — Assessment Prep**
 - Practice (~2h): Timed assessment simulation — Module 2 format
@@ -346,15 +346,15 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Tuesday 3h — Introduction to numpy**
 - Lecture (~1h): What is numpy, vectorized computation. Array creation: `np.array()`, `np.zeros()`, `np.ones()`, `np.arange()`, `np.linspace()`. Properties: `shape`, `dtype`, `ndim`. Array vs list performance (`%timeit`)
-- Practice (~2h): **Exercise Set 36** — 15 problems on array creation
+- Practice (~2h): **Exercise Set 37** — 15 problems on array creation
 
 **Wednesday 2h — Array Indexing + Operations**
 - Lecture (~1h): 1D/2D indexing and slicing, `reshape()`, `.T`. Element-wise operations (`+`, `-`, `*`, `/`). Broadcasting basics (scalar+array, 1D+2D)
-- Practice (~1h): **Exercise Set 37** — 12 problems on indexing and operations
+- Practice (~1h): **Exercise Set 38** — 12 problems on indexing and operations
 
 **Thursday 2h — Universal Functions + Boolean Arrays**
 - Lecture (~1h): ufuncs (`np.sqrt`, `np.exp`, `np.log`, `np.abs`, `np.round`). Comparison ops on arrays → boolean arrays. `np.where(condition, x, y)`, `np.any()`, `np.all()`
-- Practice (~1h): **Exercise Set 38** — 12 problems on ufuncs and boolean operations
+- Practice (~1h): **Exercise Set 39** — 12 problems on ufuncs and boolean operations
 
 > **Homework Week 11:** "numpy Warm-up" — create arrays from formulas, vectorized computations, compare execution times with `%timeit`. Due Mar 1.
 
@@ -374,19 +374,19 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Descriptive Statistics**
 - Lecture (~1h): `np.mean()`, `np.median()`, `np.std()`, `np.var()`, `np.min()`, `np.max()`, `np.argmin()`, `np.argmax()`, `np.sum()`, `np.cumsum()`, `np.percentile()`. The `axis` parameter. When mean vs median matters
-- Practice (~2h): **Exercise Set 39** — 15 problems on descriptive statistics
+- Practice (~2h): **Exercise Set 40** — 15 problems on descriptive statistics
 
 **Tuesday 3h — Correlation + Boolean Masking**
 - Lecture (~1h): `np.corrcoef()`, interpreting correlation (strong/weak, positive/negative), correlation ≠ causation. Boolean indexing on arrays, combining conditions (`&`, `|`, `~`), `np.count_nonzero()`
-- Practice (~2h): **Exercise Set 40** — 15 problems on correlation and masking
+- Practice (~2h): **Exercise Set 41** — 15 problems on correlation and masking
 
 **Wednesday 2h — Random Numbers**
 - Lecture (~1h): `np.random.default_rng()`, `rng.random()`, `rng.integers()`, `rng.normal()`, `rng.choice()`, `rng.shuffle()`. Seeds for reproducibility. Generating synthetic data for testing
-- Practice (~1h): **Exercise Set 41** — 12 problems on random numbers and sampling
+- Practice (~1h): **Exercise Set 42** — 12 problems on random numbers and sampling
 
 **Thursday 2h — Histograms + Binning**
 - Lecture (~1h): `np.histogram()`, `np.digitize()`, weighted averages (`np.average(arr, weights=w)`), distribution shapes (normal, skewed, bimodal)
-- Practice (~1h): **Exercise Set 42** — 12 problems on binning and distributions
+- Practice (~1h): **Exercise Set 43** — 12 problems on binning and distributions
 
 > **Homework Week 12:** "Statistical Analysis" — given a dataset as arrays, compute descriptive stats, correlation matrix, detect outliers, write findings in a Jupyter Notebook. Due Mar 8.
 
@@ -396,17 +396,17 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — numpy + pandas Integration**
 - Lecture (~1h): `.values`, `.to_numpy()`, vectorized column operations with numpy functions, `np.where()`/`np.select()` for conditional columns in pandas, performance comparison (numpy vs apply vs loops)
-- Practice (~2h): **Exercise Set 43** — 15 problems on integration
+- Practice (~2h): **Exercise Set 44** — 15 problems on integration
 
 **Tuesday 3h — Comprehensive Practice**
-- Practice (~3h): **Exercise Set 44** — 10 scenario-based problems using numpy + pandas together (compute, interpret, explain)
+- Practice (~3h): **Exercise Set 45** — 10 scenario-based problems using numpy + pandas together (compute, interpret, explain)
 
 **Wednesday 2h — Practice (continued)**
-- Practice (~2h): **Exercise Set 45** — 8 end-to-end problems with interpretation focus
+- Practice (~2h): **Exercise Set 46** — 8 end-to-end problems with interpretation focus
 
 **Thursday 2h — Module 3 Review**
 - Review (~1h): Rapid-fire review of all numpy + statistics topics
-- Practice (~1h): **Mixed Exercise Set 46** — 12 problems spanning all numpy topics
+- Practice (~1h): **Mixed Exercise Set 47** — 12 problems spanning all numpy topics
 
 > **Homework Week 13:** "numpy Statistical Toolkit" — full statistical analysis: descriptive stats, correlation, outlier detection, write summary. Due Mar 15.
 
@@ -422,7 +422,7 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Wednesday 2h — Module 3 Review (continued)**
 - Review (~1h): Address remaining weak spots
-- Practice (~1h): **Mixed Exercise Set 47** — 12 problems, timed
+- Practice (~1h): **Mixed Exercise Set 48** — 12 problems, timed
 
 **Thursday 2h — Module 3 Assessment Prep**
 - Practice (~2h): Final practice, mixed computation + interpretation
@@ -439,16 +439,16 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Tuesday 3h — Introduction to matplotlib**
 - Lecture (~1h): `import matplotlib.pyplot as plt`, figure/axes objects (`fig, ax = plt.subplots()`), basic line plot, customization (color, linewidth, marker, label), `ax.legend()`, labels/title, `%matplotlib inline`
-- Practice (~2h): **Exercise Set 48** — 12 problems on line charts
+- Practice (~2h): **Exercise Set 49** — 12 problems on line charts
   - Multi-line comparisons, annotations, time series
 
 **Wednesday 2h — Bar Charts**
 - Lecture (~1h): `ax.bar()`, `ax.barh()`, grouped bars, stacked bars, adding value labels
-- Practice (~1h): **Exercise Set 49** — 12 problems on bar charts
+- Practice (~1h): **Exercise Set 50** — 12 problems on bar charts
 
 **Thursday 2h — Scatter Plots**
 - Lecture (~1h): `ax.scatter()`, color/size/alpha for multi-variable encoding, colorbar, identifying correlation visually
-- Practice (~1h): **Exercise Set 50** — 12 problems on scatter plots
+- Practice (~1h): **Exercise Set 51** — 12 problems on scatter plots
 
 ---
 
@@ -466,19 +466,19 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — Histograms + Box Plots**
 - Lecture (~1h): Histograms: `ax.hist()`, bins, overlapping. Box plots: `ax.boxplot()` — quartiles, whiskers, outliers. When to use each for distribution analysis
-- Practice (~2h): **Exercise Set 51** — 15 problems on histograms and box plots
+- Practice (~2h): **Exercise Set 52** — 15 problems on histograms and box plots
 
 **Tuesday 3h — Heatmaps + Other Types + Customization**
 - Lecture (~1h): Heatmaps: `ax.imshow()` with colorbar. Pie charts and when NOT to use them. Figure size, colors (named, hex, colormaps), fonts, grid, tick formatting/rotation, annotations (`ax.annotate()`, `ax.text()`), removing spines, `plt.style.use()`
-- Practice (~2h): **Exercise Set 52** — 15 problems on heatmaps, other types, and customization
+- Practice (~2h): **Exercise Set 53** — 15 problems on heatmaps, other types, and customization
 
 **Wednesday 2h — Subplots + Layouts**
 - Lecture (~1h): `plt.subplots(nrows, ncols)`, `fig.suptitle()`, shared axes, `plt.tight_layout()`
-- Practice (~1h): **Exercise Set 53** — 12 problems on subplots and layouts
+- Practice (~1h): **Exercise Set 54** — 12 problems on subplots and layouts
 
 **Thursday 2h — Introduction to seaborn**
 - Lecture (~1h): What is seaborn, built-in themes. Distribution: `sns.histplot()`, `sns.kdeplot()`. Relational: `sns.scatterplot()`, `sns.lineplot()` with `hue`/`size`/`style`. Categorical: `sns.barplot()`, `sns.boxplot()`, `sns.violinplot()`
-- Practice (~1h): **Exercise Set 54** — 12 problems on seaborn basics
+- Practice (~1h): **Exercise Set 55** — 12 problems on seaborn basics
 
 > **Homework Week 16:** "Chart Collection" — one polished example of each chart type (line, bar, scatter, histogram, box plot, heatmap), saved as PNGs. Each with clear title and labels. Due Apr 5.
 
@@ -488,20 +488,20 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 
 **Monday 3h — seaborn Advanced**
 - Lecture (~1h): Figure-level functions: `sns.catplot()`, `sns.relplot()`, `sns.displot()` with `col`/`row` faceting. `sns.pairplot()`. `sns.heatmap()` (annotated correlation matrices). `sns.jointplot()`
-- Practice (~2h): **Exercise Set 55** — 15 problems on advanced seaborn
+- Practice (~2h): **Exercise Set 56** — 15 problems on advanced seaborn
 
 **Tuesday 3h — Choosing the Right Chart + Interpretation**
 - Lecture (~1h): Decision framework (comparison → bar, distribution → histogram/box, relationship → scatter, trend → line, composition → stacked bar). Common mistakes: 3D charts, misleading scales, truncated axes. Color accessibility: colorblind-safe palettes. How to read and interpret charts, making them self-explanatory
-- Practice (~2h): **Exercise Set 56** — 15 problems on chart selection and interpretation
+- Practice (~2h): **Exercise Set 57** — 15 problems on chart selection and interpretation
   - 🟢 1–5: Given data, choose the correct chart type
   - 🟡 6–10: Spot what's wrong with given (bad) charts, fix them
   - 🔴 11–15: Given a dataset, choose 3 charts that tell a complete story, write interpretation
 
 **Wednesday 2h — End-to-End Visual Analysis**
-- Practice (~2h): **Exercise Set 57** — comprehensive: explore a dataset with 5+ charts, write findings in markdown
+- Practice (~2h): **Exercise Set 58** — comprehensive: explore a dataset with 5+ charts, write findings in markdown
 
 **Thursday 2h — Practice (continued)**
-- Practice (~2h): **Exercise Set 58** — given a dataset and a question, create appropriate charts, annotate, interpret
+- Practice (~2h): **Exercise Set 59** — given a dataset and a question, create appropriate charts, annotate, interpret
 
 > **Homework Week 17:** "Seaborn Collection" — recreate Week 16 charts using seaborn where applicable, plus create a pairplot, faceted plot, and annotated heatmap. Due Apr 12.
 
@@ -510,11 +510,11 @@ Two weeks off. Students complete the Week 4 homework and review fundamentals.
 ### Week 18 — Visualization Review (Apr 12–15)
 
 **Monday 3h — Practice Session**
-- Practice (~3h): **Exercise Set 59** — full visual analysis workflow on a fresh dataset
+- Practice (~3h): **Exercise Set 60** — full visual analysis workflow on a fresh dataset
 
 **Tuesday 3h — Module 4 Review**
 - Review (~1h): Rapid-fire review of all visualization topics
-- Practice (~2h): **Mixed Exercise Set 60** — 12 problems spanning all chart types and both libraries
+- Practice (~2h): **Mixed Exercise Set 61** — 12 problems spanning all chart types and both libraries
 
 **Wednesday 2h — Assessment Prep**
 - Practice (~2h): Timed assessment simulation
